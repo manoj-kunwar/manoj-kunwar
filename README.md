@@ -16,14 +16,6 @@ I'm a final-year **B.Tech Computer Science & Engineering** student at **Parul Un
 
 I've built and shipped four production applications: a **telemedicine platform with live video consultations**, a **rental marketplace**, a **job portal**, and a **bilingual youth club platform** — each live, open source and built end to end. I'm also exploring **AI engineering** with retrieval-augmented generation and LLM-powered apps.
 
-```yaml
-name:      Manoj Kunwar
-location:  Vadodara, Gujarat, India
-education: B.Tech CSE @ Parul University (2023 – 2027)
-focus:     Full-stack engineering · System design · AI-powered applications
-status:    Open to SDE & full-stack internships or new-grad roles (2027) 🚀
-```
-
 ---
 
 ## 🛠️ Tech Stack

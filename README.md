@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Manoj Kunwar — Full-Stack Developer" width="100%" />
+  <img src="assets/banner.svg" alt="Manoj Kunwar — Full-Stack Engineer" width="100%" />
 </div>
 
 <p align="center">
@@ -7,21 +7,21 @@
   <a href="https://www.linkedin.com/in/manoj-kunwar56"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:manojkunwar626@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/Manojkunwar/"><img src="https://img.shields.io/badge/LeetCode-1666%20Peak-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/manojkunwar_76"><img src="https://img.shields.io/badge/CodeChef-1382-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://www.codechef.com/users/manojkunwar_76"><img src="https://img.shields.io/badge/CodeChef-1386%20Max-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
 </p>
 
 ## 👋 Hi, I'm Manoj
 
-I'm a final-year **B.Tech Computer Science & Engineering** student at **Parul University** (Class of 2027) who loves turning ideas into **production-ready full-stack products** — from database indexes and API design to pixel-clean interfaces.
+I'm a final-year **B.Tech Computer Science & Engineering** student at **Parul University** (Class of 2027) who turns ideas into **production-ready full-stack products** — from database schemas and API design to clear, reliable interfaces.
 
-I've shipped real applications used by real people: a **property rental & travel platform**, a **telemedicine platform with live video consultations**, a **youth club portal**, and a **job portal** — all live on the internet, not just on my laptop.
+I've built and shipped four production applications: a **telemedicine platform with live video consultations**, a **rental marketplace**, a **job portal**, and a **bilingual youth club platform** — each live, open source and built end to end. I'm also exploring **AI engineering** with retrieval-augmented generation and LLM-powered apps.
 
 ```yaml
 name:      Manoj Kunwar
 location:  Vadodara, Gujarat, India
 education: B.Tech CSE @ Parul University (2023 – 2027)
-focus:     Full-stack development · System design · Scalable web apps
-status:    Open to SDE / Full-Stack internships & new-grad roles 🚀
+focus:     Full-stack engineering · System design · AI-powered applications
+status:    Open to SDE & full-stack internships or new-grad roles (2027) 🚀
 ```
 
 ---
@@ -90,11 +90,11 @@ status:    Open to SDE / Full-Stack internships & new-grad roles 🚀
 | Project | What it does | Stack | Links |
 |---|---|---|---|
 | 🎬 **CineMatch AI** | AI movie recommender — describe a mood or prompt and get personalised picks | Next.js · TypeScript · LangChain · Gemini | [Repo](https://github.com/manoj-kunwar/Langchain) |
-| 🏛️ **High School Youth Club** | Bilingual community & admin portal: events, notices, gallery, CMS, RBAC & audit logs | Next.js · Express · MongoDB · Tailwind | [Live](https://youth-club-frontend-eight.vercel.app) · [Repo](https://github.com/manoj-kunwar/youth_club) |
-| 💼 **Rozgar Nepal** | Job portal for seekers, employers & admins — job maps, resume uploads, Redis caching | MERN · Redis · Cloudinary · Mapbox · Docker | [Live](https://rozgar-ne.vercel.app) · [Repo](https://github.com/manoj-kunwar/Rozgar) |
+| 🏛️ **High School Youth Club** | Bilingual community platform & admin CMS: events, notices, gallery and volunteer registration | Next.js · Express · MongoDB · Tailwind | [Live](https://youth-club-frontend-eight.vercel.app) · [Repo](https://github.com/manoj-kunwar/youth_club) |
+| 💼 **Rozgar Nepal** | Job portal for seekers, employers & admins — job maps, résumé uploads, Redis caching | MERN · Redis · Cloudinary · Mapbox · Docker | [Live](https://rozgar-ne.vercel.app) · [Repo](https://github.com/manoj-kunwar/Rozgar) |
 | 🧾 **Mini ERP + CRM** | Operations portal: customers, inventory, stock movements, sales challans & role dashboards | TypeScript · Express · MySQL · React | [Repo](https://github.com/manoj-kunwar/mini-erp-crm) |
 | 🍽️ **QuickDine** | Premium restaurant table booking with diner, owner & admin portals | React 19 · TypeScript · Tailwind v4 | [Repo](https://github.com/manoj-kunwar/Restaurant-Booking-Platform) |
-| 🌐 **Portfolio** | Interactive 3D portfolio & case-study showcase | React 19 · Vite · Three.js · Framer Motion | [Live](https://portfolio-three-ashen-84.vercel.app) · [Repo](https://github.com/manoj-kunwar/portfolio) |
+| 🌐 **Portfolio** | Portfolio with a grounded AI agent, interactive case studies and verified achievements | React 19 · Vite · Tailwind CSS · Vercel | [Live](https://portfolio-three-ashen-84.vercel.app) · [Repo](https://github.com/manoj-kunwar/portfolio) |
 
 ---
 
@@ -120,16 +120,17 @@ status:    Open to SDE / Full-Stack internships & new-grad roles 🚀
 <p align="center">
   <img src="https://img.shields.io/badge/955%2B-DSA%20Problems%20Solved-22D3EE?style=for-the-badge&logo=codeforces&logoColor=white" />
   <img src="https://img.shields.io/badge/LeetCode-1666%20Peak%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  <img src="https://img.shields.io/badge/CodeChef-1382%20Rating-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodeChef-1386%20Max%20Rating-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
   <img src="https://img.shields.io/badge/266%2B%20Day-Coding%20Streak-34D399?style=for-the-badge&logo=hotjar&logoColor=white" />
 </p>
 
 - 🧠 **955+ DSA problems** solved across LeetCode, GeeksforGeeks, HackerRank, Codeforces and CodeChef
-- 📈 **LeetCode:** 1666 peak contest rating across 30+ rated contests · **CodeChef:** 1382 rating (max 1386) across 17 rated contests
+- 📈 **LeetCode:** 1666 peak contest rating across 30+ rated contests · **CodeChef:** 1386 max rating across 17 rated contests
 - 🔥 **266+ day coding streak** and **7 achievement badges** on Codolio
-- 💎 **Smart Coder Diamond Certificate** from Smart Interviews for competitive programming
-- ☁️ **AWS:** Cloud Practitioner Essentials & Academy Cloud Foundations
+- 💎 **Smart Coder — Diamond Certificate** from Smart Interviews
+- ☁️ **AWS:** Cloud Practitioner Essentials & Cloud Foundations
 - 🤖 **IBM:** Artificial Intelligence Fundamentals
+- 🌐 **NPTEL · IIT Kharagpur:** Introduction to Internet of Things — Elite (79%, Jul–Oct 2026)
 
 ---
 

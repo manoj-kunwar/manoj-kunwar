@@ -93,17 +93,19 @@ I've built and shipped four production applications: a **telemedicine platform w
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manoj-kunwar&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=6366F1&text_color=C9D1D9&rank_icon=github" alt="Manoj's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manoj-kunwar&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Top languages" />
+  <img height="170" src="assets/github-stats.svg" alt="Manoj's GitHub stats" />
+  <img height="170" src="assets/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=manoj-kunwar&hide_border=true&background=0D1117&ring=22D3EE&fire=6366F1&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC&stroke=1E293B" alt="GitHub streak" />
+  <img src="assets/streak.svg" alt="Contribution streak" />
 </p>
 
 <p align="center">
   <img src="assets/contributions.svg" alt="Contribution activity" width="100%" />
 </p>
+
+<p align="center"><sub>These cards refresh automatically every day with GitHub Actions.</sub></p>
 
 ---
 

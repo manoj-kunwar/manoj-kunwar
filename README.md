@@ -33,6 +33,7 @@ status:    Open to SDE / Full-Stack internships & new-grad roles 🚀
 <td valign="top" width="25%"><b>Languages</b><br/><br/>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 </td>
@@ -72,9 +73,17 @@ status:    Open to SDE / Full-Stack internships & new-grad roles 🚀
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
 </p>
 
----
+<p align="center">
+  <b>AI &amp; LLM Engineering</b><br/><br/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-Retrieval--Augmented_Generation-6366F1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Vector_Databases-0EA5E9?style=flat-square" />
+  <img src="https://img.shields.io/badge/Embeddings-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLMs-Applications-F59E0B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+</p>
 
-## 🚀 Featured Projects
+---
 
 <table>
 <tr>

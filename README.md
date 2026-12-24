@@ -85,57 +85,6 @@ status:    Open to SDE / Full-Stack internships & new-grad roles 🚀
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/manoj-kunwar/Wanderlust">
-    <img src="https://raw.githubusercontent.com/manoj-kunwar/Wanderlust/main/assets/preview.jpg" alt="Wanderlust — Property Rental & Travel Platform" width="100%" />
-  </a>
-</td>
-<td width="50%" valign="top">
-  <h3>🏡 Wanderlust — Property Rental & Travel Platform</h3>
-  <p>A production-deployed, full-stack property hosting and travel marketplace built on the <b>MVC pattern</b> — listings & experiences, date-based bookings with GST invoices, wishlists, host dashboards, AI trip planner and more.</p>
-  <p>
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-    <img src="https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black" />
-    <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
-  </p>
-  <p>
-    <a href="https://staynest-btlq.onrender.com"><b>🌐 Live Demo</b></a> &nbsp;·&nbsp;
-    <a href="https://github.com/manoj-kunwar/Wanderlust"><b>💻 Source Code</b></a>
-  </p>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/manoj-kunwar/CareOS">
-    <img src="https://raw.githubusercontent.com/manoj-kunwar/CareOS/main/assets/preview.jpg" alt="CareOS — Doctor Appointment & Telemedicine Platform" width="100%" />
-  </a>
-</td>
-<td width="50%" valign="top">
-  <h3>🩺 CareOS — Telemedicine & Appointment Platform</h3>
-  <p>A MERN-stack telemedicine platform with <b>real-time video consultations</b> (ZegoCloud WebRTC), appointment booking, reviews and secure role-based access for <b>Admins, Doctors and Patients</b>.</p>
-  <p>
-    <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-    <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-  </p>
-  <p>
-    <a href="https://doctor-and-patient.vercel.app"><b>🌐 Live Demo</b></a> &nbsp;·&nbsp;
-    <a href="https://github.com/manoj-kunwar/CareOS"><b>💻 Source Code</b></a>
-  </p>
-</td>
-</tr>
-</table>
-
 ### More things I've built
 
 | Project | What it does | Stack | Links |

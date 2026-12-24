@@ -143,7 +143,7 @@ status:    Open to SDE / Full-Stack internships & new-grad roles 🚀
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manoj-kunwar&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=6366F1&text_color=C9D1D9&rank_icon=github" alt="Manoj's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manoj-kunwar&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=6366F1&text_color=C9D1D9&rank_icon=github" alt="Manoj's GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manoj-kunwar&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Top languages" />
 </p>
 
@@ -152,7 +152,7 @@ status:    Open to SDE / Full-Stack internships & new-grad roles 🚀
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manoj-kunwar&bg_color=0D1117&color=22D3EE&line=6366F1&point=F8FAFC&area=true&hide_border=true" alt="Contribution graph" width="95%" />
+  <img src="assets/contributions.svg" alt="Contribution activity" width="100%" />
 </p>
 
 ---

@@ -7,6 +7,8 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const LOGIN = process.env.GITHUB_LOGIN || "manoj-kunwar";
+const REPOSITORY = process.env.GITHUB_REPOSITORY || `${LOGIN}/${LOGIN}`;
+const BRANCH = process.env.GITHUB_REF_NAME || "main";
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const API = "https://api.github.com";
 const OUT_DIR = path.resolve("assets");
@@ -507,8 +509,10 @@ ${cellMarkup.join("\n")}
 `;
 }
 
-// GitHub proxies README images through camo, which caches by URL. When any
-// card changes, bump the ?v= token in README.md so GitHub fetches the new art.
+// GitHub proxies README images through camo, which caches by URL and strips
+// query strings from relative image paths. The cards are therefore referenced
+// via raw.githubusercontent.com with a ?v= token; whenever a card changes the
+// token is bumped so GitHub fetches a fresh copy under a new cache key.
 async function refreshCacheBusters(names) {
   let readme;
   try {
@@ -519,8 +523,14 @@ async function refreshCacheBusters(names) {
   const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15);
   let next = readme;
   for (const name of names) {
-    const pattern = new RegExp(`assets/${name.replace(".", "\\.")}(?:\\?v=[^"\\s>]*)?`, "g");
-    next = next.replace(pattern, `assets/${name}?v=${stamp}`);
+    const pattern = new RegExp(
+      `(?:https://raw\\.githubusercontent\\.com/[^/"\\s]+/[^/"\\s]+/[^/"\\s]+/)?assets/${name.replace(".", "\\.")}(?:\\?v=[^"\\s>]*)?`,
+      "g"
+    );
+    next = next.replace(
+      pattern,
+      `https://raw.githubusercontent.com/${REPOSITORY}/${BRANCH}/assets/${name}?v=${stamp}`
+    );
   }
   if (next === readme) return false;
   await writeFile(README_PATH, next, "utf8");

@@ -163,7 +163,7 @@ status:    Open to SDE / Full-Stack internships & new-grad roles 🚀
   <img src="https://img.shields.io/badge/955%2B-DSA%20Problems%20Solved-22D3EE?style=for-the-badge&logo=codeforces&logoColor=white" />
   <img src="https://img.shields.io/badge/LeetCode-1666%20Peak%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   <img src="https://img.shields.io/badge/CodeChef-1382%20Rating-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
-  <img src="https://img.shields.io/badge/266%2B-Day-Coding%20Streak-34D399?style=for-the-badge&logo=googlefit&logoColor=white" />
+  <img src="https://img.shields.io/badge/266%2B%20Day-Coding%20Streak-34D399?style=for-the-badge&logo=hotjar&logoColor=white" />
 </p>
 
 - 🧠 **955+ DSA problems** solved across LeetCode, GeeksforGeeks, HackerRank, Codeforces and CodeChef

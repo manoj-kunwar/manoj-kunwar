@@ -16,19 +16,19 @@
   <text x="24" y="36" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#22D3EE">Top Languages</text>
   <clipPath id="langs-bar"><rect x="24" y="50" width="282" height="8" rx="4"/></clipPath>
   <rect x="24" y="50" width="282" height="8" rx="4" fill="#161B22"/>
-  <g clip-path="url(#langs-bar)"><rect x="24.00" y="50" width="132.90" height="8" fill="#F1E05A"/><rect x="156.90" y="50" width="114.59" height="8" fill="#3178C6"/><rect x="271.49" y="50" width="23.83" height="8" fill="#A91E50"/><rect x="295.32" y="50" width="7.72" height="8" fill="#563D7C"/><rect x="303.04" y="50" width="2.83" height="8" fill="#E34C26"/><rect x="305.87" y="50" width="0.40" height="8" fill="#2496ED"/></g>
+  <g clip-path="url(#langs-bar)"><rect x="24.00" y="50" width="133.89" height="8" fill="#F1E05A"/><rect x="157.89" y="50" width="113.83" height="8" fill="#3178C6"/><rect x="271.72" y="50" width="23.67" height="8" fill="#A91E50"/><rect x="295.39" y="50" width="7.67" height="8" fill="#563D7C"/><rect x="303.06" y="50" width="2.81" height="8" fill="#E34C26"/><rect x="305.87" y="50" width="0.40" height="8" fill="#2496ED"/></g>
   <circle cx="29" cy="82.0" r="3.5" fill="#F1E05A"/>
   <text x="40" y="86.0" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#C9D1D9">JavaScript</text>
-  <text x="306" y="86.0" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">47.13%</text>
+  <text x="306" y="86.0" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">47.48%</text>
   <circle cx="29" cy="100.2" r="3.5" fill="#3178C6"/>
   <text x="40" y="104.2" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#C9D1D9">TypeScript</text>
-  <text x="306" y="104.2" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">40.63%</text>
+  <text x="306" y="104.2" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">40.37%</text>
   <circle cx="29" cy="118.4" r="3.5" fill="#A91E50"/>
   <text x="40" y="122.4" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#C9D1D9">EJS</text>
-  <text x="306" y="122.4" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">8.45%</text>
+  <text x="306" y="122.4" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">8.39%</text>
   <circle cx="29" cy="136.6" r="3.5" fill="#563D7C"/>
   <text x="40" y="140.6" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#C9D1D9">CSS</text>
-  <text x="306" y="140.6" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">2.74%</text>
+  <text x="306" y="140.6" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">2.72%</text>
   <circle cx="29" cy="154.8" r="3.5" fill="#E34C26"/>
   <text x="40" y="158.8" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#C9D1D9">HTML</text>
   <text x="306" y="158.8" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">1.00%</text>

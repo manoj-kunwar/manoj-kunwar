@@ -3,13 +3,14 @@
 // Runs daily in GitHub Actions. No npm dependencies; requires Node 20+ and a
 // GITHUB_TOKEN (the automatic Actions token works).
 
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const LOGIN = process.env.GITHUB_LOGIN || "manoj-kunwar";
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const API = "https://api.github.com";
 const OUT_DIR = path.resolve("assets");
+const README_PATH = path.resolve("README.md");
 
 const FONT_SANS = "'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 const FONT_MONO = "'JetBrains Mono','SF Mono',Menlo,Consolas,monospace";
@@ -506,6 +507,26 @@ ${cellMarkup.join("\n")}
 `;
 }
 
+// GitHub proxies README images through camo, which caches by URL. When any
+// card changes, bump the ?v= token in README.md so GitHub fetches the new art.
+async function refreshCacheBusters(names) {
+  let readme;
+  try {
+    readme = await readFile(README_PATH, "utf8");
+  } catch {
+    return false;
+  }
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15);
+  let next = readme;
+  for (const name of names) {
+    const pattern = new RegExp(`assets/${name.replace(".", "\\.")}(?:\\?v=[^"\\s>]*)?`, "g");
+    next = next.replace(pattern, `assets/${name}?v=${stamp}`);
+  }
+  if (next === readme) return false;
+  await writeFile(README_PATH, next, "utf8");
+  return true;
+}
+
 async function main() {
   if (!TOKEN) {
     throw new Error("GITHUB_TOKEN is required to fetch GitHub analytics.");
@@ -528,13 +549,23 @@ async function main() {
   };
 
   await mkdir(OUT_DIR, { recursive: true });
+  let changed = false;
   for (const [name, contents] of Object.entries(files)) {
+    let previous = null;
+    try {
+      previous = await readFile(path.join(OUT_DIR, name), "utf8");
+    } catch {
+      previous = null;
+    }
+    if (previous !== contents) changed = true;
     await writeFile(path.join(OUT_DIR, name), contents, "utf8");
   }
+  const cacheBustersUpdated = changed ? await refreshCacheBusters(Object.keys(files)) : false;
 
   console.log(
     `Updated analytics for ${LOGIN}: ${repos.length} repos, ${summary.total} contributions, ` +
-      `current streak ${summary.current}, longest streak ${summary.longest}, top language ${topLanguage}.`
+      `current streak ${summary.current}, longest streak ${summary.longest}, top language ${topLanguage}. ` +
+      `Changed: ${changed ? "yes" : "no"}; cache busters updated: ${cacheBustersUpdated ? "yes" : "no"}.`
   );
 }
 

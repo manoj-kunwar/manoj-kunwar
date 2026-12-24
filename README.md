@@ -93,16 +93,16 @@ I've built and shipped four production applications: a **telemedicine platform w
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="assets/github-stats.svg" alt="Manoj's GitHub stats" />
-  <img height="170" src="assets/top-langs.svg" alt="Top languages" />
+  <img height="170" src="assets/github-stats.svg?v=20261224T163601" alt="Manoj's GitHub stats" />
+  <img height="170" src="assets/top-langs.svg?v=20261224T163601" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="assets/streak.svg" alt="Contribution streak" />
+  <img src="assets/streak.svg?v=20261224T163601" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img src="assets/contributions.svg" alt="Contribution activity" width="100%" />
+  <img src="assets/contributions.svg?v=20261224T163601" alt="Contribution activity" width="100%" />
 </p>
 
 <p align="center"><sub>These cards refresh automatically every day with GitHub Actions.</sub></p>

@@ -29,12 +29,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_LOGIN: manoj-kunwar
+          PORTFOLIO_URL: https://portfolio-three-ashen-84.vercel.app/
+          PAGESPEED_STRATEGY: mobile
+          PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
         run: node scripts/update-stats.mjs
       - name: Commit refreshed cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats.svg assets/top-langs.svg assets/streak.svg assets/contributions.svg README.md
+          git add assets/github-stats.svg assets/top-langs.svg assets/streak.svg assets/contributions.svg assets/habits.svg assets/pagespeed.svg assets/pagespeed.json README.md
           if git diff --cached --quiet; then
             echo "Analytics cards are already up to date."
           else

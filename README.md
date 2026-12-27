@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <a href="https://portfolio-three-ashen-84.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0B1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio-three-ashen-84.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0B1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/manoj-kunwar56"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:manojkunwar626@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/Manojkunwar/"><img src="https://img.shields.io/badge/LeetCode-1666%20Peak-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
@@ -14,7 +14,18 @@
 
 I'm a final-year **B.Tech Computer Science & Engineering** student at **Parul University** (Class of 2027) who turns ideas into **production-ready full-stack products** — from database schemas and API design to clear, reliable interfaces.
 
-I've built and shipped four production applications: a **telemedicine platform with live video consultations**, a **rental marketplace**, a **job portal**, and a **bilingual youth club platform** — each live, open source and built end to end. I'm also exploring **AI engineering** with retrieval-augmented generation and LLM-powered apps.
+I've built and shipped production applications end to end — most recently **CareOS**, a **telemedicine platform with live video consultations**, and **Wanderlust**, a **rental marketplace with an AI trip planner** — alongside a job portal and a bilingual youth club platform. I'm also exploring **AI engineering** with retrieval-augmented generation and LLM-powered apps.
+
+<p align="center">
+  <a href="https://portfolio-three-ashen-84.vercel.app/"><b>🌐 Visit my portfolio → portfolio-three-ashen-84.vercel.app</b></a>
+</p>
+
+### 🚀 Featured live products
+
+| Product | What it does | Stack | Live | Source |
+|---|---|---|---|---|
+| 🩺 **CareOS** | Full-stack telemedicine platform with real-time video consultations, appointment booking and role-based portals for patients, doctors and admins | MERN · ZegoCloud WebRTC · Socket.IO · Tailwind CSS · Vercel | [doctor-and-patient.vercel.app](https://doctor-and-patient.vercel.app/) | [CareOS](https://github.com/manoj-kunwar/CareOS) |
+| 🏡 **Wanderlust** | Property booking & travel platform with a booking engine, GST invoices, wishlists, AI trip planner and host analytics | Node.js · Express · MongoDB · EJS · Google Gemini · Render | [wanderlust-pdro.onrender.com](https://wanderlust-pdro.onrender.com/) | [Wanderlust](https://github.com/manoj-kunwar/Wanderlust) |
 
 ---
 
@@ -86,23 +97,43 @@ I've built and shipped four production applications: a **telemedicine platform w
 | 💼 **Rozgar Nepal** | Job portal for seekers, employers & admins — job maps, résumé uploads, Redis caching | MERN · Redis · Cloudinary · Mapbox · Docker | [Live](https://rozgar-ne.vercel.app) · [Repo](https://github.com/manoj-kunwar/Rozgar) |
 | 🧾 **Mini ERP + CRM** | Operations portal: customers, inventory, stock movements, sales challans & role dashboards | TypeScript · Express · MySQL · React | [Repo](https://github.com/manoj-kunwar/mini-erp-crm) |
 | 🍽️ **QuickDine** | Premium restaurant table booking with diner, owner & admin portals | React 19 · TypeScript · Tailwind v4 | [Repo](https://github.com/manoj-kunwar/Restaurant-Booking-Platform) |
-| 🌐 **Portfolio** | Portfolio with a grounded AI agent, interactive case studies and verified achievements | React 19 · Vite · Tailwind CSS · Vercel | [Live](https://portfolio-three-ashen-84.vercel.app) · [Repo](https://github.com/manoj-kunwar/portfolio) |
+| 🌐 **Portfolio** | Portfolio with a grounded AI agent, interactive case studies and verified achievements | React 19 · Vite · Tailwind CSS · Vercel | [Live](https://portfolio-three-ashen-84.vercel.app/) · [Repo](https://github.com/manoj-kunwar/portfolio) |
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/github-stats.svg?v=20261227T111508" alt="Manoj's GitHub stats" />
-  <img height="170" src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/top-langs.svg?v=20261227T111508" alt="Top languages" />
+  <img height="170" src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/github-stats.svg?v=20261227T175759" alt="Manoj's GitHub stats" />
+  <img height="170" src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/top-langs.svg?v=20261227T175759" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/streak.svg?v=20261227T111508" alt="Contribution streak" />
+  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/streak.svg?v=20261227T175759" alt="Contribution streak" />
 </p>
 
+### 💡 Coding habits and recent activity
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/contributions.svg?v=20261227T111508" alt="Contribution activity" width="100%" />
+  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/habits.svg?v=20261227T175759" alt="Coding habits and recent activity — commit activity per time of day, per day of week, and language activity" width="100%" />
+</p>
+
+<p align="center"><sub>Public commit activity over the last 12 months, grouped by local commit time, weekday and language.</sub></p>
+
+### ⚡ PageSpeed Insights
+
+<p align="center">
+  <a href="https://portfolio-three-ashen-84.vercel.app/">
+    <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/pagespeed.svg?v=20261227T175759" alt="PageSpeed Insights for portfolio-three-ashen-84.vercel.app" width="100%" />
+  </a>
+</p>
+
+<p align="center"><sub>Google PageSpeed Insights audit of my live portfolio — <a href="https://portfolio-three-ashen-84.vercel.app/"><b>tap the card to visit portfolio-three-ashen-84.vercel.app</b></a>.</sub></p>
+
+### 📅 Contributions calendar
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/contributions.svg?v=20261227T175759" alt="3D contributions calendar for manoj-kunwar — current streak and average contributions per day" width="100%" />
 </p>
 
 <p align="center"><sub>These cards refresh automatically every day with GitHub Actions.</sub></p>
@@ -131,7 +162,7 @@ I've built and shipped four production applications: a **telemedicine platform w
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://portfolio-three-ashen-84.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://portfolio-three-ashen-84.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/manoj-kunwar56"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:manojkunwar626@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://leetcode.com/u/Manojkunwar/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>

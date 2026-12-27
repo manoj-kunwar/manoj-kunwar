@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <a href="https://portfolio-three-ashen-84.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0B1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio-three-ashen-84.vercel.app/"><img src="assets/portfolio-badge.svg" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/manoj-kunwar56"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:manojkunwar626@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/Manojkunwar/"><img src="https://img.shields.io/badge/LeetCode-1666%20Peak-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
@@ -162,7 +162,7 @@ I've built and shipped production applications end to end — most recently **Ca
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://portfolio-three-ashen-84.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://portfolio-three-ashen-84.vercel.app/"><img src="assets/portfolio-badge.svg" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/manoj-kunwar56"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:manojkunwar626@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://leetcode.com/u/Manojkunwar/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>

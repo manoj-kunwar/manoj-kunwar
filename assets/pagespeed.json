@@ -4,10 +4,10 @@
   "strategy": "mobile",
   "source": "lighthouse",
   "scores": {
-    "performance": 84,
+    "performance": 75,
     "accessibility": 100,
     "best-practices": 100,
     "seo": 100
   },
-  "checkedAt": "2026-12-27T18:09:58.870Z"
+  "checkedAt": "2026-12-27T18:12:21.227Z"
 }

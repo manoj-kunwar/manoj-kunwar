@@ -16,7 +16,12 @@ const README_PATH = path.resolve("README.md");
 const PORTFOLIO_URL = (process.env.PORTFOLIO_URL || "https://portfolio-three-ashen-84.vercel.app/").replace(/\/?$/, "/");
 const PAGESPEED_STRATEGY = process.env.PAGESPEED_STRATEGY || "mobile";
 const PAGESPEED_API_KEY = process.env.PAGESPEED_API_KEY || "";
+const LIGHTHOUSE_REPORT = process.env.LIGHTHOUSE_REPORT || "";
 const PAGESPEED_PATH = path.join(OUT_DIR, "pagespeed.json");
+const UTC_OFFSET_MINUTES = Number.isFinite(Number(process.env.COMMIT_UTC_OFFSET_MINUTES))
+  ? Number(process.env.COMMIT_UTC_OFFSET_MINUTES)
+  : 330; // IST (UTC+05:30) — GitHub's REST API returns commit dates normalised to UTC.
+const UTC_OFFSET_LABEL = process.env.COMMIT_TIMEZONE_LABEL || "IST";
 const PAGESPEED_CATEGORIES = [
   { key: "performance", label: "Performance" },
   { key: "accessibility", label: "Accessibility" },
@@ -211,8 +216,9 @@ async function fetchLanguages(repos) {
 }
 
 // Builds the "coding habits" dataset from the author's public commits over the
-// last 12 months. Commit author dates carry their original UTC offset, so the
-// hour and weekday buckets reflect the timezone the commit was written in.
+// last 12 months. GitHub's REST API returns commit dates normalised to UTC (the
+// original +05:30 offset is lost), so dates are shifted into the author's local
+// timezone before they are bucketed by hour and weekday.
 async function fetchCommitHabits(repos) {
   const hours = Array(24).fill(0);
   const days = Array(7).fill(0);
@@ -236,12 +242,9 @@ async function fetchCommitHabits(repos) {
         for (const item of batch) {
           const date = item?.commit?.author?.date || item?.commit?.committer?.date;
           if (!date) continue;
-          const offsetMatch = date.match(/([+-])(\d{2}):?(\d{2})$/);
-          const offsetMinutes = offsetMatch
-            ? (offsetMatch[1] === "+" ? 1 : -1) * (Number(offsetMatch[2]) * 60 + Number(offsetMatch[3]))
-            : 0;
-          const local = new Date(new Date(date).getTime() + offsetMinutes * 60000);
-          if (Number.isNaN(local.getTime())) continue;
+          const utc = new Date(date);
+          if (Number.isNaN(utc.getTime())) continue;
+          const local = new Date(utc.getTime() + UTC_OFFSET_MINUTES * 60000);
           hours[local.getUTCHours()] += 1;
           days[local.getUTCDay()] += 1;
           total += 1;
@@ -587,7 +590,7 @@ function renderHabitsSvg(habits, languageTotals) {
   <line x1="${left}" y1="51" x2="${right}" y2="51" stroke="${C.border}" stroke-width="1"/>
 
   <text x="${left}" y="83" font-family="${FONT_SANS}" font-size="13" font-weight="700" fill="${C.bright}">Commit activity per time of day</text>
-  <text x="${right}" y="83" text-anchor="end" font-family="${FONT_SANS}" font-size="10.5" fill="${C.muted}">Local commit time (00 = 12am, 23 = 11pm)</text>
+  <text x="${right}" y="83" text-anchor="end" font-family="${FONT_SANS}" font-size="10.5" fill="${C.muted}">Local commit time (${escapeXml(UTC_OFFSET_LABEL)}, 24h)</text>
 ${gridLines}
   <line x1="${left}" y1="${hourBase}" x2="${right}" y2="${hourBase}" stroke="${C.border}" stroke-width="1.2"/>
 ${hourBars}
@@ -657,7 +660,7 @@ function renderPageSpeedSvg(data) {
   <text x="${right}" y="36" text-anchor="end" font-family="${FONT_MONO}" font-size="12.5" fill="${C.text}">${escapeXml(displayUrl)}</text>
   <line x1="${left}" y1="52" x2="${right}" y2="52" stroke="${C.border}" stroke-width="1"/>
 ${gauges}
-  <text x="${right}" y="${height - 12}" text-anchor="end" font-family="${FONT_SANS}" font-size="10.5" fill="${C.muted}">Google PageSpeed Insights · ${strategyLabel} Lighthouse${checked}</text>
+  <text x="${right}" y="${height - 12}" text-anchor="end" font-family="${FONT_SANS}" font-size="10.5" fill="${C.muted}">${data.source === "lighthouse" ? `Lighthouse audit · ${strategyLabel}` : `Google PageSpeed Insights · ${strategyLabel} Lighthouse`}${checked}</text>
 </svg>
 `;
 }
@@ -777,6 +780,39 @@ async function readCachedPageSpeed() {
   }
 }
 
+// Reads the Lighthouse report produced by the workflow's audit step. This keeps
+// the PageSpeed card genuinely live every day without needing a Google API key
+// (the keyless PageSpeed Insights quota is shared and almost always exhausted).
+async function readLighthouseReport() {
+  if (!LIGHTHOUSE_REPORT) return null;
+  try {
+    const report = JSON.parse(await readFile(path.resolve(LIGHTHOUSE_REPORT), "utf8"));
+    const categories = report?.categories;
+    if (!categories) throw new Error("missing Lighthouse categories");
+    const scores = {};
+    for (const { key } of PAGESPEED_CATEGORIES) {
+      const value = categories[key]?.score;
+      if (typeof value !== "number") throw new Error(`missing ${key} score`);
+      scores[key] = Math.round(value * 100);
+    }
+    const fetched = typeof report.fetchTime === "string" && !Number.isNaN(Date.parse(report.fetchTime))
+      ? new Date(report.fetchTime).toISOString()
+      : new Date().toISOString();
+    const formFactor = report?.configSettings?.formFactor === "desktop" ? "desktop" : PAGESPEED_STRATEGY;
+    return {
+      requestedUrl: PORTFOLIO_URL,
+      finalUrl: report.finalDisplayedUrl || report.finalUrl || PORTFOLIO_URL,
+      strategy: formFactor,
+      source: "lighthouse",
+      scores,
+      checkedAt: fetched,
+    };
+  } catch (error) {
+    console.warn(`Lighthouse report skipped: ${error.message}`);
+    return null;
+  }
+}
+
 // PageSpeed Insights' keyless quota is shared and frequently exhausted, so a
 // PAGESPEED_API_KEY secret is optional. When the live audit is unavailable the
 // last verified run from assets/pagespeed.json is rendered instead.
@@ -803,6 +839,7 @@ async function fetchPageSpeed() {
       requestedUrl: PORTFOLIO_URL,
       finalUrl: payload?.lighthouseResult?.finalUrl || PORTFOLIO_URL,
       strategy: PAGESPEED_STRATEGY,
+      source: "pagespeed",
       scores,
       checkedAt: new Date().toISOString(),
     };
@@ -853,7 +890,7 @@ async function main() {
   const languageTotals = await fetchLanguages(repos);
   const habits = await fetchCommitHabits(repos);
   const cachedPageSpeed = await readCachedPageSpeed();
-  const freshPageSpeed = await fetchPageSpeed();
+  const freshPageSpeed = (await readLighthouseReport()) || (await fetchPageSpeed());
   const pageSpeed = freshPageSpeed || cachedPageSpeed;
   const topLanguage = Object.entries(languageTotals).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
   const summary = { ...summariseContributions(calendar), topLanguage };

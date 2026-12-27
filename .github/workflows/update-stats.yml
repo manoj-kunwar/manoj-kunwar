@@ -25,6 +25,20 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
+      # Lighthouse runs in CI so the PageSpeed card gets fresh real scores every
+      # day without needing a Google PageSpeed Insights API key. The step is
+      # non-fatal: if it fails the script keeps the last verified scores.
+      - name: Run Lighthouse audit
+        continue-on-error: true
+        env:
+          PORTFOLIO_URL: https://portfolio-three-ashen-84.vercel.app/
+        run: |
+          npx --yes lighthouse@13.9.1 "$PORTFOLIO_URL" \
+            --output=json \
+            --output-path="${RUNNER_TEMP}/lighthouse-report.json" \
+            --only-categories=performance,accessibility,best-practices,seo \
+            --chrome-flags="--headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage" \
+            --quiet
       - name: Generate analytics cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -32,6 +46,9 @@ jobs:
           PORTFOLIO_URL: https://portfolio-three-ashen-84.vercel.app/
           PAGESPEED_STRATEGY: mobile
           PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
+          LIGHTHOUSE_REPORT: ${{ runner.temp }}/lighthouse-report.json
+          COMMIT_UTC_OFFSET_MINUTES: "330"
+          COMMIT_TIMEZONE_LABEL: IST
         run: node scripts/update-stats.mjs
       - name: Commit refreshed cards
         run: |

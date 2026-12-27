@@ -890,7 +890,13 @@ async function main() {
   const languageTotals = await fetchLanguages(repos);
   const habits = await fetchCommitHabits(repos);
   const cachedPageSpeed = await readCachedPageSpeed();
-  const freshPageSpeed = (await readLighthouseReport()) || (await fetchPageSpeed());
+  // Prefer the official PageSpeed Insights API when a key secret is configured;
+  // otherwise use the Lighthouse report produced by this workflow. The last
+  // verified scores are kept only if both live sources are unavailable.
+  const freshPageSpeed =
+    (PAGESPEED_API_KEY ? await fetchPageSpeed() : null) ||
+    (await readLighthouseReport()) ||
+    (PAGESPEED_API_KEY ? null : await fetchPageSpeed());
   const pageSpeed = freshPageSpeed || cachedPageSpeed;
   const topLanguage = Object.entries(languageTotals).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
   const summary = { ...summariseContributions(calendar), topLanguage };

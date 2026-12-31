@@ -104,18 +104,18 @@ I've built and shipped production applications end to end — most recently **Ca
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/github-stats.svg?v=20261230T115922" alt="Manoj's GitHub stats" />
-  <img height="170" src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/top-langs.svg?v=20261230T115922" alt="Top languages" />
+  <img height="170" src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/github-stats.svg?v=20261231T122850" alt="Manoj's GitHub stats" />
+  <img height="170" src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/top-langs.svg?v=20261231T122850" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/streak.svg?v=20261230T115922" alt="Contribution streak" />
+  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/streak.svg?v=20261231T122850" alt="Contribution streak" />
 </p>
 
 ### 💡 Coding habits and recent activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/habits.svg?v=20261230T115922" alt="Coding habits and recent activity — commit activity per time of day, per day of week, and language activity" width="100%" />
+  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/habits.svg?v=20261231T122850" alt="Coding habits and recent activity — commit activity per time of day, per day of week, and language activity" width="100%" />
 </p>
 
 <p align="center"><sub>Public commit activity over the last 12 months, grouped by local commit time, weekday and language.</sub></p>
@@ -124,7 +124,7 @@ I've built and shipped production applications end to end — most recently **Ca
 
 <p align="center">
   <a href="https://portfolio-three-ashen-84.vercel.app/">
-    <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/pagespeed.svg?v=20261230T115922" alt="PageSpeed Insights for portfolio-three-ashen-84.vercel.app" width="100%" />
+    <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/pagespeed.svg?v=20261231T122850" alt="PageSpeed Insights for portfolio-three-ashen-84.vercel.app" width="100%" />
   </a>
 </p>
 
@@ -133,7 +133,7 @@ I've built and shipped production applications end to end — most recently **Ca
 ### 📅 Contributions calendar
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/contributions.svg?v=20261230T115922" alt="3D contributions calendar for manoj-kunwar — current streak and average contributions per day" width="100%" />
+  <img src="https://raw.githubusercontent.com/manoj-kunwar/manoj-kunwar/main/assets/contributions.svg?v=20261231T122850" alt="3D contributions calendar for manoj-kunwar — current streak and average contributions per day" width="100%" />
 </p>
 
 <p align="center"><sub>These cards refresh automatically every day with GitHub Actions.</sub></p>

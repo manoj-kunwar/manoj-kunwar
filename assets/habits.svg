@@ -25,7 +25,7 @@
   </defs>
   <path d="M36 20l1.8 5 5 1.8-5 1.8-1.8 5-1.8-5-5-1.8 5-1.8 1.8-5z" fill="#22D3EE"/>
   <text x="52" y="37" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#22D3EE">Coding habits and recent activity</text>
-  <text x="954" y="37" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#8B949E">158 public commits · last 12 months</text>
+  <text x="954" y="37" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#8B949E">160 public commits · last 12 months</text>
   <line x1="30" y1="51" x2="954" y2="51" stroke="#1E293B" stroke-width="1"/>
 
   <text x="30" y="83" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Commit activity per time of day</text>
@@ -58,8 +58,8 @@
   <rect x="424.3" y="214.0" width="20" height="30.0" rx="6.0" fill="url(#habits-bar)" opacity="0.86"/>
   <text x="434.3" y="207.0" text-anchor="middle" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#C9D1D9">5</text>
   <text x="434.3" y="263" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10" fill="#8B949E">10</text>
-  <rect x="462.8" y="226.0" width="20" height="18.0" rx="6.0" fill="url(#habits-bar)" opacity="0.86"/>
-  <text x="472.8" y="219.0" text-anchor="middle" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#C9D1D9">3</text>
+  <rect x="462.8" y="214.0" width="20" height="30.0" rx="6.0" fill="url(#habits-bar)" opacity="0.86"/>
+  <text x="472.8" y="207.0" text-anchor="middle" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#C9D1D9">5</text>
   <text x="472.8" y="263" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10" fill="#8B949E">11</text>
   <rect x="501.3" y="237.0" width="20" height="7.0" rx="3.5" fill="url(#habits-bar)" opacity="0.86"/>
   <text x="511.3" y="230.0" text-anchor="middle" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#C9D1D9">1</text>
@@ -119,8 +119,8 @@
   <rect x="329.7" y="358.0" width="26" height="70.0" rx="6.0" fill="url(#habits-bar-day)" opacity="0.86"/>
   <text x="342.7" y="351.0" text-anchor="middle" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#C9D1D9">35</text>
   <text x="342.7" y="448" text-anchor="middle" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#8B949E">Fri</text>
-  <rect x="386.6" y="370.0" width="26" height="58.0" rx="6.0" fill="url(#habits-bar-day)" opacity="0.86"/>
-  <text x="399.6" y="363.0" text-anchor="middle" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#C9D1D9">29</text>
+  <rect x="386.6" y="366.0" width="26" height="62.0" rx="6.0" fill="url(#habits-bar-day)" opacity="0.86"/>
+  <text x="399.6" y="359.0" text-anchor="middle" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#C9D1D9">31</text>
   <text x="399.6" y="448" text-anchor="middle" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#8B949E">Sat</text>
 
   <line x1="448" y1="292" x2="448" y2="446" stroke="#1E293B" stroke-width="1"/>
@@ -128,7 +128,7 @@
   <text x="954" y="302" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" fill="#64748B">Share of code across public repositories</text>
   <text x="468" y="336" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#C9D1D9">TypeScript</text>
   <rect x="592" y="327" width="294" height="10" rx="5" fill="#161B22"/>
-  <rect x="592" y="327" width="156.4" height="10" rx="5" fill="#3178C6"/>
+  <rect x="592" y="327" width="156.2" height="10" rx="5" fill="#3178C6"/>
   <text x="954" y="336" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#F8FAFC">53%</text>
   <text x="468" y="361" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#C9D1D9">JavaScript</text>
   <rect x="592" y="352" width="294" height="10" rx="5" fill="#161B22"/>
@@ -145,5 +145,5 @@
   <text x="468" y="436" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#C9D1D9">Other</text>
   <rect x="592" y="427" width="294" height="10" rx="5" fill="#161B22"/>
   <rect x="592" y="427" width="4.0" height="10" rx="5" fill="#64748B"/>
-  <text x="954" y="436" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#F8FAFC">0.7%</text>
+  <text x="954" y="436" text-anchor="end" font-family="'Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#F8FAFC">0.8%</text>
 </svg>
